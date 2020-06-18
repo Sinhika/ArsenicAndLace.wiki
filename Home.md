@@ -1,0 +1,49 @@
+# Simple Arsenic and Lace
+
+Adds the materials arsenic, arsenide bronze, and arsenide gold, as well as old lace burial shrouds. Arsenic has no ore, and is derived entirely from the Fusion Furnace. Now with Tenebrium!  
+
+Long ago, people would preserve taxidermy with arsenic salts. Recently we have learned that the dark forces that create the zombies of Minecraftia use these same materials to preserve the spawned zombies! By using the magic of the Fusion Furnace, one can fuse rotten zombie flesh with either skeleton bones, or slime balls, to distill the minerals orpiment and realgar. This starts a chain of events to create ingots of refined arsenic. This can be used to make tools, but arsenic is a brittle metal, so it cannot make armor. Arsenic can be alloyed with copper to make arsenide bronze, and gold to make arsenide gold. These two alloys are strong enough to make armor as well as tools. Additionally, arsenide gold can be alloyed with obsidian blocks to make the glassy material Tenebrium, which makes very durable tools and armor.  
+
+Further, we have found that the arsenic sometimes preserves the Old Lace Shroud in which the undead was originally interred.  
+![Arsenic Items](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/arsenide_items.png)  
+
+Arsenic tools are comparable to wood, though with a slightly higher durability, and a higher enchantability. They are repaired with arsenic ingots.  
+
+Arsenide Bronze tools are comparable with Bronze tools, but with a slightly higher durability, and higher enchantability. However, the are not as sharp, and standard Bronze tools work a little faster. These items are repaired with arsenide bronze ingots.  
+
+Arsenide Gold tools are comparable to Gold, with a slightly lower enchantability, but a higher durability. These items are repaired with arsenide gold ingots.  
+
+Tenebrium is between diamond and onyx in most aspects except durability. The durability of tenebrium is exceptionally high.  
+
+![Arsenic Armors](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/ArsenicArmor.png)  
+On the left is an Old Lace Shroud. These are very weak, and not designed for protection. They only provide a single point of armor protection. They lack durability, and while they can be repaired with silk thread, are generally best broken down into a small stack of threads (four). However, an Old Lace Shroud is highly enchantable, with a max enchantment level of 24!  
+
+On the center-left is Arsenide Bronze. It is comparable to standard Bronze armor, though has a slightly higher enchantability.  
+
+On the center-right is Arsenide Gold. It has a slightly lower enchantability than Gold, but a higher durability.  
+
+And Tenebrium armor is on the right (on a storage block), which has a durability higher than Onyx.  
+
+So, to begin, one starts by distilling the minerals orpiment and realgar. The inefficient way to do it is on the crafting table. This method uses much more rotten flesh, and does not grant experience orbs.  
+![Inefficient method of creating orpiment and realgar](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/inefficient2.png)  
+
+A preferable way is to use the Fusion Furnace, as shown below.  
+![Efficient method](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/efficient.png)  
+
+The orpiment and realgar can be combined to make arsenide salts.  
+![Arsenide salts recipe](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/salts.png)  
+
+Orpiment and realgar can be smelted into small arsenic chunks, while arsenide salts can be smelted into a medium arsenic chunk.  
+![](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/smeltAs.png)  
+
+There is also a secret recipe. If you want to use a few poisonous potatoes (don't use them all!), they can be used as a catalyst to fuse orpiment and realgar in the Fusion Furnace, making a large chunk.  
+![A use for poisonous potatoes!](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/potato.png)  
+
+Chunks follow standard compounding recipes. Large chunks are smelted to produce ingots.  
+
+Arsenic ingots can be combined in the Fusion Furnace to create small, medium, or large chunks of other alloys. Combining Arsenic with Copper creates Arsenide Bronze. Combining Arsenic with Gold creates Arsenide Gold. Ground rose dye catalyzes to create small chunks, more rotten zombie flesh creates medium chunks, and redstone dust creates large chunks.  
+
+To create Tenebrium, an arsenide gold ingot (a smelted ingot, not the unrefined large chunk) is fused with an obsidian block. Using rotten flesh creates a small tenebrium chunk, a gold nugget creates a medium chunk, and a piece of Nether quartz creates a large chunk. Chunks are combined or broken down as other chunks, and a large chunk is smelted into a tenebrium ingot.  
+
+
+
