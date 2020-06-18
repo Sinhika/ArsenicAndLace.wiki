@@ -59,4 +59,28 @@ Old Lace Shrouds cannot be created, but can be repaired with silk (if enchanted?
 There are storage blocks for the ingots. Below are Arsenide Gold, Arsenide Bronze, and Arsenic, along with their ingots. The picture of Tenebrium armor above shows the Tenebrium storage block.  
 ![Arsenic Blocks](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/blocks.png)  
 
+Zombies and skeletons can appear with all of the Arsenide equipment (including Tenebrium), and the ingots and Old Lace Shrouds can appear in chests in various locations. Tenebrium does not appear in chests at this point.  
+
+Arsenic, arsenide bronze, and arsenide gold swords inflict the poison status. Arsenic swords (which are about a durable as wooden swords) inflict Poison long enough do do about five points of damage (2.5 hearts) over time. Arsenide bronze will do two points of damage, and arsenide gold will do three. Tenebrium does not inflict poison. Keep in mind that the Poison status does not affect undead or spiders.  
+
+Additionally (Thank you, Zot!), arsenide gold will affect werewolves from Mo' Creatures like Silver. There is a Boolean variable in the config file which can be changed to false to prevent this.  
+
+Pressure plates are now included! They are only made from arsenic. The imprint of the zombie face is faint, but it is there. The arsenic pressure plate works like a wooden pressure plate. It triggers whenever anything steps on it, and emits a redstone charge of 15.  
+
+Addenda: Steve was asking if, given that the Old Lace Shroud sometimes survives because it is heavily laced with arsenide salts to preserve the corpse, if it could be used in the Fusion Furnace. We tried to stuff one in the furnace, and to everyone's pleasant surprise, it works!  
+
+The Old Lace Shroud can be used as a catalyst:  
+![Shroud as catalyst](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/shroudfuse.png)  
+
+If fused with two pieces of rotten zombie flesh, it produces one small pile of arsenide salts (which can be smelted into a medium arsenic chunk). If it is used as a catalyst with one piece of realgar and one piece of orpiment, it actually produces one large chunk of arsenic.  
+
+Further...  
+
+Steve was stuffing random things into the Fusion furnace, and found a way to create slime balls!  
+![Slime Fusion recipoe](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/tree.png)  
+
+Oak leaves are shown, but any leave block will do. (Yes, they must be harvested with shears.) When a leaf block is combined with boiled cactus (cactus green dye), using zombie flesh as a catalyst, a slime ball is created. This could be of benefit to those who do not have access to large swamps.  
+
+
+
 
