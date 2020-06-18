@@ -45,5 +45,18 @@ Arsenic ingots can be combined in the Fusion Furnace to create small, medium, or
 
 To create Tenebrium, an arsenide gold ingot (a smelted ingot, not the unrefined large chunk) is fused with an obsidian block. Using rotten flesh creates a small tenebrium chunk, a gold nugget creates a medium chunk, and a piece of Nether quartz creates a large chunk. Chunks are combined or broken down as other chunks, and a large chunk is smelted into a tenebrium ingot.  
 
+**Arsenide Bronze**: Arsenic + Copper : (SC) Red dye (MC) Rotten Flesh (LC) Redstone Dust  
+
+**Arsenide Gold**: Arsenic + Gold : (SC) Red dye (MC) Rotten Flesh (LC) Redstone Dust  
+
+**Tenebrium**: Obsidian block + Arsenide Gold : (SC) Rotten Flesh (MC) Gold Nugget (LC) Netherquartz  
+
+Recipes for tools and armor are standard.  
+
+Old Lace Shrouds cannot be created, but can be repaired with silk (if enchanted?), and can also be broken down into four silk threads.  
+![shroud-to-string recipe](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/shroud.png)  
+
+There are storage blocks for the ingots. Below are Arsenide Gold, Arsenide Bronze, and Arsenic, along with their ingots. The picture of Tenebrium armor above shows the Tenebrium storage block.  
+![Arsenic Blocks](https://raw.githubusercontent.com/Sinhika/ArsenicAndLace/1.15/images/blocks.png)  
 
 
