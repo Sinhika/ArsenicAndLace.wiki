@@ -12,10 +12,10 @@ It is a basic furnace with a second output in the lower corner. It runs on necro
 * Wither Skeleton Skull = 24 items
 
 # Recipe
-`ABA`
-`BRB`
-`ABA`
-where A=arsenic ingot, B=bone, R=rotten meat.
+`ABA`  
+`BRB`  
+`ABA`  
+where A=arsenic ingot, B=bone, R=rotten meat.  
 ![Necrotic Furnace Recipe](https://github.com/Sinhika/ArsenicAndLace/blob/1.18/images/necrotic_furnace_recipe.png?raw=true)
 
 # Automation
