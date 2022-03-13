@@ -10,13 +10,13 @@ Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=d
 {|
 !Block !! Mining Level !! Hardness !! Resistance !! Light !! Drops
 |-
-| Arsenic Block || 2 || 3.0 || 10.0 || 0 || itself
+| Arsenic Block || 1 || 3.0 || 10.0 || 0 || itself
 |-
 | Arsenide Bronze Block || 2 || 5.0 || 20.0 || 0 || itself
 |-
-| Arsenide Gold Block || 2 || 4.0 || 16.0 || 0 || itself
+| Arsenide Gold Block || 1 || 4.0 || 16.0 || 0 || itself
 |-
-| Tenebrium Block || 2 || 12.0 || 55.0 || 0 || itself
+| Tenebrium Block || 4 || 12.0 || 55.0 || 0 || itself
 |}
 Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the same stats as metal blocks.
 
